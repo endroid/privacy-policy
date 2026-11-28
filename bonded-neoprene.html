@@ -1,29 +1,182 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bonded Neoprene Privacy Policy</title>
+<title>Privacy policy · Bonded Neoprene</title>
+<style>
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body { margin: 0; background: #faf9f6; color: #202427; font: 1.06rem/1.65 system-ui,sans-serif; }
+.wrap { width: min(100% - 2.5rem, 46rem); margin: auto; }
+header { background: #1C1B1D; color: #F2EEE9; border-top: .36rem solid #F5AE8B; padding: 2.1rem 0 1.7rem; }
+.brand { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+h1, h2 { font-family: Georgia,serif; font-weight: 500; line-height: 1.1; overflow-wrap: anywhere; }
+h1 { margin: .45rem 0; font-size: clamp(2.35rem, 6vw, 3.6rem); }
+header code { font-size: .85rem; }
+nav { display: flex; flex-wrap: wrap; gap: .2rem .7rem; padding: .95rem 0; border-bottom: 1px solid #c8cac8; }
+a { color: #174e66; text-underline-offset: .2em; }
+nav a { display: inline-block; padding: .31rem .42rem; font-size: .91rem; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #14638a; outline-offset: 2px; }
+article { padding: 1.6rem 0 3rem; overflow-wrap: break-word; scroll-margin-top: 23rem; }
+article:focus { outline: none; }
+h2 { margin: 0; font-size: clamp(1.95rem, 5vw, 2.7rem); }
+.meta { margin: .65rem 0 1.75rem; color: #4b5356; font-size: .9rem; }
+h3 { margin: 1.6rem 0 .38rem; font-size: 1.19rem; line-height: 1.4; }
+p { margin: .4rem 0 .86rem; }
+.end { margin-top: 1.8rem; padding-top: .8rem; border-top: 1px solid #c8cac8; }
+@supports selector(:has(:target)) {
+  article:not(:first-of-type):not(:target), main:has(article:target) article:not(:target) { display: none; }
+  body:not(:has(article:target)) nav a[href="#en-US"],
+  body:has(#en-US:target) nav a[href="#en-US"],
+  body:has(#nl-NL:target) nav a[href="#nl-NL"],
+  body:has(#de-DE:target) nav a[href="#de-DE"],
+  body:has(#fr-FR:target) nav a[href="#fr-FR"],
+  body:has(#es-ES:target) nav a[href="#es-ES"],
+  body:has(#it-IT:target) nav a[href="#it-IT"],
+  body:has(#pt-BR:target) nav a[href="#pt-BR"] { background: #e2e9eb; color: #182e39; border-radius: .25rem; text-decoration: none; font-weight: 650; }
+}
+@media print { header { background: white; color: black; border: 0; padding: 0; } nav { display: none; } .wrap { width: 100%; } a { color: inherit; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="brand">Endroid</p>
+  <h1>Bonded Neoprene</h1>
+  <code>nl.endroid.bondedneoprene</code>
+</div></header>
+<div class="wrap">
+<nav aria-label="Languages">
+  <a href="#en-US" lang="en-US" hreflang="en-US">English</a>
+  <a href="#nl-NL" lang="nl-NL" hreflang="nl-NL">Nederlands</a>
+  <a href="#de-DE" lang="de-DE" hreflang="de-DE">Deutsch</a>
+  <a href="#fr-FR" lang="fr-FR" hreflang="fr-FR">Français</a>
+  <a href="#es-ES" lang="es-ES" hreflang="es-ES">Español</a>
+  <a href="#it-IT" lang="it-IT" hreflang="it-IT">Italiano</a>
+  <a href="#pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+</nav>
 <main>
-<h1>Bonded Neoprene Privacy Policy</h1>
-<p>Effective 27 November 2026. Endroid operates Bonded Neoprene
-(<code>nl.endroid.bondedneoprene</code>). Contact us at
-<a href="mailto:info@endroid.nl">info@endroid.nl</a>.</p>
-<h2>On your device</h2>
-<p>You can browse, search and save favourites offline. Favourites are stored
-in the app's private storage. When you pick an icon, the app can share that
-image with your launcher through a temporary read grant. The app does not use
-advertising or analytics and does not require an account.</p>
-<h2>Optional icon requests</h2>
-<p>The app reads launchable apps visible to Android so you can choose which
-ones to request. The ZIP contains names, launcher components and icon images
-for the apps you select, plus a licence-proof record. If verification is
-configured, Google Play may be contacted to obtain signed licence proof. The
-app passes the ZIP to an email client you choose. If you send the email,
-Endroid receives your email address, the ZIP and any text you add. We use
-these to verify and handle your request and reply when needed. Your email
-provider processes messages under its own terms. Endroid keeps request
-information as needed to handle the request and related support.</p>
-<p>You can contact us to ask about access, correction or deletion of your
-request data. The app is intended for ages 13 and up.</p>
+<article lang="en-US" id="en-US" tabindex="-1" aria-labelledby="title-en-US">
+  <h2 id="title-en-US">Privacy policy</h2>
+  <p class="meta"><time datetime="2026-11-28">Updated 28 November 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#en-US" hreflang="en-US">Terms of service</a></p>
+  <h3>On your device</h3>
+  <p>Endroid, based in the Netherlands, provides Bonded Neoprene. You can browse, search and save favourites offline, without an account, ads or analytics. Favourites stay in the app’s private storage. To apply icons, the pack looks for compatible launchers. Picking one icon gives the requesting app read-only access to that image.</p>
+  <h3>What happens before you send a request</h3>
+  <p>Opening Requests looks up launchable apps on your device to show which icons are missing. The full list is not uploaded. If you prepare a request, the pack creates a ZIP in its private cache with the names, Android package and activity identifiers, and icon images of only the apps you selected.</p>
+  <p>Before an email is opened, the pack asks the installed <a href="https://policies.google.com/privacy">Google Play</a> licensing service to check this pack’s package name and a number derived from your selection. It does not send the selected app names or images in that check. The ZIP includes Google’s signed answer if available: the licence result, pack and version, request number, time and a Google Play user ID specific to this pack. Otherwise it records that proof was unavailable. Neither a negative answer nor missing proof prevents you from sharing the ZIP. The pack does not receive your Google password or payment card details.</p>
+  <h3>Who can receive your information</h3>
+  <p>The email or sharing app you choose gets read-only access to the attachment. You can cancel. Endroid receives your address, message and attachment only if you send them to us. Your mail provider and ours process mail under their own policies; ordinary email is not necessarily end-to-end encrypted.</p>
+  <p>We use submissions to provide the support you request and have a legitimate interest in verifying entitlement and documenting fulfilled requests. When making a requested design, the app name and reference icon may be processed with artwork tools such as OpenAI. The new icon and its app mapping may appear in a future pack update. We do not sell personal data or use it for advertising.</p>
+  <h3>Retention, deletion and contact</h3>
+  <p>Clear the app’s cache to remove temporary files, or clear app storage or uninstall to remove favourites as well. This does not erase copies in a launcher or mailbox. Endroid keeps correspondence and licence records only as long as needed to handle and document the request, provide follow-up support or meet a legal obligation.</p>
+  <p>Email <a href="mailto:info@endroid.nl">info@endroid.nl</a> with the pack name and the address you used to ask for access, correction or deletion. Where applicable you can also ask to restrict processing, object, request portability or complain to your data protection authority. The pack is intended for ages 13 and up; a parent or guardian can contact us about information a child has sent.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hosts this page and may process your IP address to serve and secure it. The page loads no analytics or tracking scripts.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#en-US" hreflang="en-US">Terms of service</a></p>
+</article>
+<article lang="nl-NL" id="nl-NL" tabindex="-1" aria-labelledby="title-nl-NL">
+  <h2 id="title-nl-NL">Privacyverklaring</h2>
+  <p class="meta"><time datetime="2026-11-28">Bijgewerkt op 28 november 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#nl-NL" hreflang="nl-NL">Gebruiksvoorwaarden</a></p>
+  <h3>Op je apparaat</h3>
+  <p>Endroid, gevestigd in Nederland, biedt Bonded Neoprene aan. Je kunt offline bladeren, zoeken en favorieten bewaren, zonder account, advertenties of gebruiksanalyse. Favorieten staan in de privéopslag van de app. Om iconen toe te passen zoekt het pakket naar geschikte launchers. Kies je één icoon, dan krijgt de aanvragende app alleen leestoegang tot die afbeelding.</p>
+  <h3>Wat er gebeurt voordat je een verzoek verstuurt</h3>
+  <p>Als je het aanvraagscherm opent, zoekt de app op je apparaat naar startbare apps om te tonen welke iconen ontbreken. De volledige lijst wordt niet geüpload. Maak je een verzoek, dan maakt het pakket in zijn privécache een ZIP met de namen, Android-pakketnamen en activiteitsnamen en de icoonafbeeldingen van alleen de geselecteerde apps.</p>
+  <p>Voordat een e-mail wordt geopend, vraagt het pakket de geïnstalleerde licentieservice van <a href="https://policies.google.com/privacy">Google Play</a> om een controle met de pakketnaam van dit iconenpakket en een getal dat uit je selectie is afgeleid. De namen en afbeeldingen van de gekozen apps gaan bij die controle niet mee. Indien beschikbaar bevat de ZIP het ondertekende antwoord van Google: de licentie-uitkomst, het pakket en de versie, het verzoeknummer, het tijdstip en een Google Play-gebruikers-ID die specifiek is voor dit pakket. Anders staat erin dat het bewijs niet beschikbaar was. Ook zonder bewijs of met een negatief antwoord kun je de ZIP delen. Het pakket ontvangt geen Google-wachtwoord of betaalkaartgegevens.</p>
+  <h3>Wie je gegevens kan ontvangen</h3>
+  <p>De e-mail- of deelapp die je kiest, krijgt alleen leestoegang tot de bijlage. Je kunt annuleren. Endroid ontvangt je adres, bericht en bijlage alleen als je ze naar ons stuurt. Jouw en onze e-mailprovider verwerken e-mail volgens hun eigen beleid; gewone e-mail is niet noodzakelijk van begin tot eind versleuteld.</p>
+  <p>We gebruiken wat je instuurt om je de gevraagde ondersteuning te bieden. We hebben een gerechtvaardigd belang bij het controleren van je licentie en het documenteren van afgehandelde verzoeken. Bij het maken van een ontwerp kunnen de appnaam en het referentie-icoon worden verwerkt met ontwerpdiensten zoals OpenAI. Het nieuwe icoon en de koppeling met de app kunnen in een volgende versie verschijnen. We verkopen geen persoonsgegevens en gebruiken ze niet voor advertenties.</p>
+  <h3>Bewaartermijn, verwijderen en contact</h3>
+  <p>Wis de appcache om tijdelijke bestanden te verwijderen. Wis de appopslag of verwijder de app om ook favorieten te wissen. Kopieën in een launcher of mailbox verdwijnen hierdoor niet. Endroid bewaart correspondentie en licentiebewijzen alleen zolang dat nodig is om het verzoek te behandelen en vast te leggen, vervolgondersteuning te geven of aan een wettelijke verplichting te voldoen.</p>
+  <p>Mail <a href="mailto:info@endroid.nl">info@endroid.nl</a> met de pakketnaam en het gebruikte e-mailadres voor inzage, correctie of verwijdering. Waar van toepassing kun je ook om beperking of overdracht van je gegevens vragen, bezwaar maken of een klacht indienen bij je toezichthouder. Het pakket is bedoeld voor mensen vanaf 13 jaar. Ouders of voogden kunnen ons benaderen over gegevens die een kind heeft verstuurd.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> host deze pagina en kan je IP-adres verwerken om de pagina te leveren en te beveiligen. De pagina laadt geen analyse- of trackingscripts.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#nl-NL" hreflang="nl-NL">Gebruiksvoorwaarden</a></p>
+</article>
+<article lang="de-DE" id="de-DE" tabindex="-1" aria-labelledby="title-de-DE">
+  <h2 id="title-de-DE">Datenschutzerklärung</h2>
+  <p class="meta"><time datetime="2026-11-28">Stand: 28. November 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#de-DE" hreflang="de-DE">Nutzungsbedingungen</a></p>
+  <h3>Auf deinem Gerät</h3>
+  <p>Endroid mit Sitz in den Niederlanden bietet Bonded Neoprene an. Du kannst die Galerie offline durchsuchen und Favoriten speichern, ohne Konto, Werbung oder Nutzungsanalyse. Favoriten bleiben im privaten Speicher der App. Zum Anwenden der Icons sucht das Paket nach kompatiblen Launchern. Wählst du ein einzelnes Icon, erhält die anfragende App nur Lesezugriff auf dieses Bild.</p>
+  <h3>Bevor du eine Anfrage sendest</h3>
+  <p>Beim Öffnen der Icon-Anfragen sucht die App lokal nach startbaren Apps, um fehlende Icons anzuzeigen. Die vollständige Liste wird nicht hochgeladen. Wenn du eine Anfrage vorbereitest, erstellt das Paket im privaten Cache eine ZIP-Datei mit Namen, Android-Paket- und Activity-Kennungen und Icon-Bildern nur der ausgewählten Apps.</p>
+  <p>Noch bevor eine E-Mail geöffnet wird, fragt das Paket beim installierten Lizenzdienst von <a href="https://policies.google.com/privacy">Google Play</a> mit seinem eigenen Paketnamen und einer aus deiner Auswahl abgeleiteten Nummer an. Namen und Bilder der ausgewählten Apps werden bei dieser Prüfung nicht übermittelt. Die ZIP-Datei enthält, sofern verfügbar, Googles signierte Antwort: Lizenzergebnis, Paket und Version, Anfragenummer, Zeitpunkt und eine für dieses Paket spezifische Google-Play-Nutzerkennung. Andernfalls vermerkt sie, dass kein Nachweis vorlag. Auch bei fehlendem oder negativem Nachweis kannst du die ZIP-Datei teilen. Das Paket erhält weder dein Google-Passwort noch Zahlungskartendaten.</p>
+  <h3>Wer deine Daten erhalten kann</h3>
+  <p>Die gewählte E-Mail- oder Freigabe-App erhält Lesezugriff auf den Anhang. Du kannst abbrechen. Endroid erhält deine Adresse, Nachricht und Anlage nur, wenn du sie uns sendest. Dein und unser E-Mail-Anbieter verarbeiten Nachrichten nach ihren eigenen Richtlinien. Gewöhnliche E-Mails sind nicht unbedingt Ende-zu-Ende-verschlüsselt.</p>
+  <p>Wir nutzen Einsendungen für die gewünschte Unterstützung. Wir haben ein berechtigtes Interesse daran, die Nutzungsberechtigung zu prüfen und erfüllte Anfragen zu dokumentieren. Beim Gestalten eines angefragten Icons können App-Name und Referenzbild mit Gestaltungsdiensten wie OpenAI verarbeitet werden. Das neue Icon und seine App-Zuordnung können in ein späteres Update aufgenommen werden. Wir verkaufen keine personenbezogenen Daten und verwenden sie nicht für Werbung.</p>
+  <h3>Aufbewahrung, Löschung und Kontakt</h3>
+  <p>Leere den App-Cache, um temporäre Dateien zu löschen. Lösche die App-Daten oder deinstalliere die App, um auch Favoriten zu entfernen. Kopien im Launcher oder Postfach bleiben davon unberührt. Endroid bewahrt Nachrichten und Lizenznachweise nur so lange auf, wie dies zur Bearbeitung und Dokumentation der Anfrage, für Rückfragen oder zur Erfüllung gesetzlicher Pflichten nötig ist.</p>
+  <p>Schreibe an <a href="mailto:info@endroid.nl">info@endroid.nl</a> und nenne das Paket und die verwendete E-Mail-Adresse, wenn du Auskunft, Berichtigung oder Löschung wünschst. Soweit anwendbar, kannst du Einschränkung oder Datenübertragbarkeit verlangen, Widerspruch einlegen oder dich bei deiner Datenschutzaufsicht beschweren. Das Paket richtet sich an Personen ab 13 Jahren. Eltern oder Sorgeberechtigte können uns wegen der von einem Kind gesendeten Daten kontaktieren.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hostet diese Seite und kann deine IP-Adresse zur Auslieferung und Absicherung verarbeiten. Die Seite lädt keine Analyse- oder Tracking-Skripte.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#de-DE" hreflang="de-DE">Nutzungsbedingungen</a></p>
+</article>
+<article lang="fr-FR" id="fr-FR" tabindex="-1" aria-labelledby="title-fr-FR">
+  <h2 id="title-fr-FR">Politique de confidentialité</h2>
+  <p class="meta"><time datetime="2026-11-28">Mise à jour : 28 novembre 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#fr-FR" hreflang="fr-FR">Conditions d’utilisation</a></p>
+  <h3>Sur votre appareil</h3>
+  <p>Endroid, établi aux Pays-Bas, propose Bonded Neoprene. Vous pouvez parcourir la galerie, effectuer des recherches et enregistrer des favoris hors ligne, sans compte, publicité ni analyse d’utilisation. Les favoris restent dans l’espace privé de l’application. Pour appliquer les icônes, le pack recherche les lanceurs compatibles. Si vous choisissez une seule icône, l’application qui l’a demandée obtient un accès en lecture seule à cette image.</p>
+  <h3>Avant l’envoi d’une demande</h3>
+  <p>Lorsque vous ouvrez les demandes d’icônes, l’application recherche sur l’appareil les applications que vous pouvez lancer afin d’afficher celles qui n’ont pas d’icône. La liste complète n’est pas transmise. Si vous préparez une demande, le pack crée dans son cache privé un fichier ZIP contenant les noms, identifiants de paquet et d’activité Android et images d’icônes des seules applications sélectionnées.</p>
+  <p>Avant même l’ouverture d’un courriel, le pack interroge le service de licence <a href="https://policies.google.com/privacy">Google Play</a> installé avec son propre nom de paquet et un numéro dérivé de votre sélection. Les noms et images des applications choisies ne sont pas transmis lors de ce contrôle. Le ZIP contient, si elle est disponible, la réponse signée de Google : résultat du contrôle, paquet et version, numéro de demande, horodatage et identifiant utilisateur Google Play propre à ce pack. À défaut, il indique que le justificatif est indisponible. Une réponse négative ou manquante n’empêche pas de partager le ZIP. Le pack ne reçoit ni votre mot de passe Google ni vos coordonnées de carte bancaire.</p>
+  <h3>Qui peut recevoir vos données</h3>
+  <p>L’application de messagerie ou de partage choisie obtient un accès en lecture seule à la pièce jointe. Vous pouvez annuler. Endroid ne reçoit votre adresse, votre message et la pièce jointe que si vous nous les envoyez. Votre fournisseur de messagerie et le nôtre traitent les courriels selon leurs propres politiques ; un courriel ordinaire n’est pas nécessairement chiffré de bout en bout.</p>
+  <p>Nous utilisons vos envois pour fournir l’assistance demandée. Nous avons un intérêt légitime à vérifier le droit d’utilisation et à documenter les demandes satisfaites. Pour créer un motif demandé, le nom de l’application et l’icône de référence peuvent être traités par des outils de création tels qu’OpenAI. La nouvelle icône et son association à l’application peuvent figurer dans une mise à jour. Nous ne vendons pas les données personnelles et ne les utilisons pas à des fins publicitaires.</p>
+  <h3>Conservation, effacement et contact</h3>
+  <p>Videz le cache de l’application pour supprimer ses fichiers temporaires. Effacez ses données ou désinstallez-la pour supprimer également les favoris. Cela n’efface pas les copies dans un lanceur ou une boîte mail. Endroid conserve les échanges et justificatifs de licence uniquement le temps nécessaire au traitement et à la documentation de la demande, à son suivi ou au respect d’une obligation légale.</p>
+  <p>Écrivez à <a href="mailto:info@endroid.nl">info@endroid.nl</a> en indiquant le pack et l’adresse utilisée pour demander l’accès à vos données, leur rectification ou leur effacement. Selon le droit applicable, vous pouvez aussi demander la limitation du traitement ou la portabilité, vous opposer au traitement ou saisir votre autorité de protection des données. Le pack s’adresse aux personnes de 13 ans et plus. Un parent ou tuteur peut nous contacter au sujet d’informations envoyées par un enfant.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> héberge cette page et peut traiter votre adresse IP pour la servir et la sécuriser. La page ne charge aucun script d’analyse ou de suivi.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#fr-FR" hreflang="fr-FR">Conditions d’utilisation</a></p>
+</article>
+<article lang="es-ES" id="es-ES" tabindex="-1" aria-labelledby="title-es-ES">
+  <h2 id="title-es-ES">Política de privacidad</h2>
+  <p class="meta"><time datetime="2026-11-28">Actualizado el 28 de noviembre de 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#es-ES" hreflang="es-ES">Condiciones de uso</a></p>
+  <h3>En tu dispositivo</h3>
+  <p>Endroid, con sede en los Países Bajos, ofrece Bonded Neoprene. Puedes explorar la galería, buscar y guardar favoritos sin conexión, sin cuenta, anuncios ni análisis de uso. Los favoritos se guardan en el espacio privado de la aplicación. Para aplicar los iconos, el pack busca lanzadores compatibles. Al elegir un solo icono, la aplicación que lo solicitó recibe acceso de solo lectura a esa imagen.</p>
+  <h3>Qué ocurre antes de enviar una solicitud</h3>
+  <p>Al abrir la sección de solicitudes se buscan localmente las aplicaciones que puedes iniciar para mostrar cuáles no tienen icono. No se sube la lista completa. Si preparas una solicitud, el pack crea en su caché privada un ZIP con los nombres, identificadores de paquete y actividad de Android e imágenes de los iconos de las aplicaciones que has seleccionado, y de ninguna otra.</p>
+  <p>Antes de abrir un correo, el pack pide al servicio de licencias de <a href="https://policies.google.com/privacy">Google Play</a> instalado que realice una comprobación con el nombre de paquete del propio pack y un número derivado de tu selección. No envía los nombres ni las imágenes de las aplicaciones elegidas en esa consulta. Si está disponible, el ZIP incluye la respuesta firmada de Google: resultado, paquete y versión, número de solicitud, fecha y hora, e identificador de usuario de Google Play específico del pack. En caso contrario, indica que la prueba no estaba disponible. Una respuesta negativa o ausente no impide compartir el ZIP. El pack no recibe tu contraseña de Google ni los datos de tu tarjeta.</p>
+  <h3>Quién puede recibir tus datos</h3>
+  <p>La aplicación de correo o para compartir que elijas obtiene acceso de solo lectura al archivo adjunto. Puedes cancelar. Endroid solo recibe tu dirección, mensaje y archivo adjunto si nos los envías. Tanto tu proveedor de correo como el nuestro procesan los mensajes conforme a sus propias políticas; el correo convencional no siempre está cifrado de extremo a extremo.</p>
+  <p>Utilizamos los envíos para ofrecer la asistencia que solicitas. Tenemos un interés legítimo en comprobar la licencia y documentar las solicitudes atendidas. Al crear un diseño solicitado, el nombre de la aplicación y el icono de referencia pueden procesarse con herramientas de diseño como OpenAI. El nuevo icono y su asociación a la aplicación pueden incluirse en una actualización. No vendemos datos personales ni los utilizamos con fines publicitarios.</p>
+  <h3>Conservación, eliminación y contacto</h3>
+  <p>Borra la caché de la aplicación para eliminar archivos temporales. Borra sus datos o desinstálala para eliminar también los favoritos. Esto no borra las copias que conserven un lanzador o un buzón de correo. Endroid conserva los mensajes y justificantes de licencia solo mientras sean necesarios para gestionar y documentar la solicitud, proporcionar asistencia de seguimiento o cumplir una obligación legal.</p>
+  <p>Escribe a <a href="mailto:info@endroid.nl">info@endroid.nl</a> e indica el pack y la dirección que utilizaste para solicitar el acceso, la rectificación o la supresión. Según la ley aplicable, también puedes pedir la limitación del tratamiento o la portabilidad, oponerte al tratamiento o reclamar ante tu autoridad de protección de datos. El pack está destinado a personas de 13 años o más. Los padres o tutores pueden consultarnos sobre datos enviados por un menor.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> aloja esta página y puede procesar tu dirección IP para servirla y protegerla. La página no carga scripts de análisis ni de seguimiento.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#es-ES" hreflang="es-ES">Condiciones de uso</a></p>
+</article>
+<article lang="it-IT" id="it-IT" tabindex="-1" aria-labelledby="title-it-IT">
+  <h2 id="title-it-IT">Informativa sulla privacy</h2>
+  <p class="meta"><time datetime="2026-11-28">Aggiornamento: 28 novembre 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#it-IT" hreflang="it-IT">Condizioni d’uso</a></p>
+  <h3>Sul tuo dispositivo</h3>
+  <p>Endroid, con sede nei Paesi Bassi, offre Bonded Neoprene. Puoi sfogliare la galleria, cercare e salvare i preferiti offline, senza account, pubblicità o analisi dell’utilizzo. I preferiti restano nello spazio privato dell’app. Per applicare le icone, il pacchetto cerca i launcher compatibili. Quando scegli una singola icona, l’app che l’ha richiesta ottiene accesso in sola lettura a quell’immagine.</p>
+  <h3>Prima di inviare una richiesta</h3>
+  <p>Quando apri le richieste di icone, l’app cerca sul dispositivo le applicazioni avviabili per mostrarti quali icone mancano. L’elenco completo non viene caricato online. Se prepari una richiesta, il pacchetto crea nella cache privata uno ZIP con nomi, identificativi del pacchetto e dell’attività Android e immagini delle icone delle sole app selezionate.</p>
+  <p>Prima che venga aperta un’email, il pacchetto chiede al servizio licenze di <a href="https://policies.google.com/privacy">Google Play</a> installato una verifica usando il nome del proprio pacchetto e un numero derivato dalla tua selezione. In questa verifica non invia nomi o immagini delle app scelte. Se disponibile, lo ZIP include la risposta firmata di Google: esito, pacchetto e versione, numero della richiesta, data e ora e un identificativo utente Google Play specifico per questo pacchetto. Altrimenti segnala che la prova non era disponibile. Una risposta negativa o assente non impedisce di condividere lo ZIP. Il pacchetto non riceve la password Google né i dati della carta di pagamento.</p>
+  <h3>Chi può ricevere le informazioni</h3>
+  <p>L’app di posta o condivisione che scegli riceve accesso in sola lettura all’allegato. Puoi annullare. Endroid riceve il tuo indirizzo, il messaggio e l’allegato solo se ce li invii. Il tuo e il nostro fornitore di posta trattano i messaggi secondo le rispettive informative; la normale posta elettronica non è necessariamente cifrata da un capo all’altro.</p>
+  <p>Usiamo il materiale inviato per fornire l’assistenza richiesta. Abbiamo un legittimo interesse a verificare il diritto d’uso e a documentare le richieste soddisfatte. Per realizzare un design richiesto, il nome dell’app e l’icona di riferimento possono essere elaborati con strumenti grafici come OpenAI. La nuova icona e l’associazione alla relativa app possono comparire in un aggiornamento. Non vendiamo dati personali né li usiamo per la pubblicità.</p>
+  <h3>Conservazione, cancellazione e contatti</h3>
+  <p>Svuota la cache per eliminare i file temporanei. Cancella i dati dell’app o disinstallala per rimuovere anche i preferiti. Le copie conservate in un launcher o in una casella di posta non vengono cancellate. Endroid conserva la corrispondenza e le prove di licenza solo per il tempo necessario a gestire e documentare la richiesta, fornire ulteriore assistenza o adempiere a obblighi di legge.</p>
+  <p>Scrivi a <a href="mailto:info@endroid.nl">info@endroid.nl</a> indicando il pacchetto e l’indirizzo utilizzato per chiedere accesso, rettifica o cancellazione. Ove previsto, puoi anche chiedere la limitazione del trattamento o la portabilità, opporti al trattamento o presentare reclamo all’autorità di protezione dei dati. Il pacchetto si rivolge a persone di almeno 13 anni. Un genitore o tutore può contattarci riguardo a informazioni inviate da un minore.</p>
+  <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> ospita questa pagina e può trattare l’indirizzo IP per fornirla e proteggerla. La pagina non carica script di analisi o tracciamento.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#it-IT" hreflang="it-IT">Condizioni d’uso</a></p>
+</article>
+<article lang="pt-BR" id="pt-BR" tabindex="-1" aria-labelledby="title-pt-BR">
+  <h2 id="title-pt-BR">Política de privacidade</h2>
+  <p class="meta"><time datetime="2026-11-28">Atualizado em 28 de novembro de 2026</time> · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#pt-BR" hreflang="pt-BR">Termos de uso</a></p>
+  <h3>No seu dispositivo</h3>
+  <p>A Endroid, com sede nos Países Baixos, oferece o Bonded Neoprene. Você pode navegar na galeria, pesquisar e salvar favoritos offline, sem conta, anúncios ou análise de uso. Os favoritos ficam no armazenamento privado do app. Para aplicar os ícones, o pacote procura inicializadores compatíveis. Ao escolher um único ícone, o app que o solicitou recebe acesso somente para leitura àquela imagem.</p>
+  <h3>O que acontece antes do envio</h3>
+  <p>Ao abrir a área de pedidos de ícones, o app procura no dispositivo os aplicativos que podem ser iniciados para mostrar quais ícones estão faltando. A lista completa não é enviada. Se você preparar um pedido, o pacote cria no cache privado um ZIP com os nomes, os identificadores de pacote e de atividade do Android e as imagens dos ícones apenas dos apps que você selecionou.</p>
+  <p>Antes de abrir um e-mail, o pacote pede ao serviço de licenciamento do <a href="https://policies.google.com/privacy">Google Play</a> instalado que faça uma verificação usando o nome do próprio pacote e um número derivado da seleção. Os nomes e as imagens dos apps selecionados não são enviados nessa verificação. Quando disponível, o ZIP inclui a resposta assinada do Google: resultado, pacote e versão, número do pedido, data e hora e um identificador de usuário do Google Play específico desse pacote. Caso contrário, registra que o comprovante não estava disponível. Uma resposta negativa ou a falta de comprovante não impede o compartilhamento do ZIP. O pacote não recebe sua senha do Google nem os dados do seu cartão.</p>
+  <h3>Quem pode receber suas informações</h3>
+  <p>O app de e-mail ou compartilhamento escolhido recebe acesso somente para leitura ao anexo. Você pode cancelar. A Endroid só recebe seu endereço, sua mensagem e o anexo se você os enviar para nós. Seu provedor de e-mail e o nosso processam mensagens conforme suas próprias políticas; o e-mail comum não é necessariamente criptografado de ponta a ponta.</p>
+  <p>Usamos o material enviado para prestar o suporte solicitado. Temos interesse legítimo em verificar o direito de uso e documentar os pedidos atendidos. Ao criar um design solicitado, o nome do app e o ícone de referência podem ser processados com ferramentas de criação como a OpenAI. O novo ícone e sua associação ao app podem aparecer em uma atualização. Não vendemos dados pessoais nem os usamos para publicidade.</p>
+  <h3>Retenção, exclusão e contato</h3>
+  <p>Limpe o cache do app para remover arquivos temporários. Limpe o armazenamento ou desinstale o app para remover também os favoritos. Isso não apaga cópias no inicializador ou na caixa de e-mail. A Endroid mantém a correspondência e os comprovantes de licença somente enquanto forem necessários para atender e documentar o pedido, prestar suporte posterior ou cumprir uma obrigação legal.</p>
+  <p>Escreva para <a href="mailto:info@endroid.nl">info@endroid.nl</a> com o nome do pacote e o endereço que você usou para solicitar acesso, correção ou exclusão. Quando aplicável, você também pode solicitar a limitação do tratamento ou a portabilidade, opor-se ao tratamento ou apresentar uma reclamação à sua autoridade de proteção de dados. O pacote destina-se a pessoas a partir de 13 anos. Pais ou responsáveis podem entrar em contato sobre informações enviadas por uma criança.</p>
+  <p>O <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> hospeda esta página e pode tratar seu endereço IP para disponibilizá-la e protegê-la. A página não carrega scripts de análise ou rastreamento.</p>
+  <p class="end">Bonded Neoprene · <a href="https://endroid.github.io/terms-of-service/bonded-neoprene.html#pt-BR" hreflang="pt-BR">Termos de uso</a></p>
+</article>
 </main>
+</div>
+</body>
 </html>

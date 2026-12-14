@@ -41,7 +41,7 @@ jobs:
           token: ${{ secrets.ANDROID_DEV_READ_TOKEN }}
           path: android-dev
           persist-credentials: false
-          sparse-checkout: apps/*/play/privacy-policy.html
+          sparse-checkout: apps/*/*/play/privacy-policy.html
           sparse-checkout-cone-mode: false
 
       - name: Sync policies to the repository root
@@ -49,14 +49,21 @@ jobs:
         shell: bash
         run: |
           shopt -s nullglob
-          for policy in ../android-dev/apps/*/play/privacy-policy.html; do
-            game="${policy#../android-dev/apps/}"
-            game="${game%%/*}"
+          policies=(../android-dev/apps/*/*/play/privacy-policy.html)
+          if (( ${#policies[@]} == 0 )); then
+            echo '::error::No privacy policies found. Keeping published pages.'
+            exit 1
+          fi
+          declare -A published=()
+          for policy in "${policies[@]}"; do
+            game=$(basename "${policy%/play/privacy-policy.html}")
+            [[ ! -v published[$game] ]] || { echo "::error::Duplicate app: $game"; exit 1; }
+            published[$game]=1
             cp -- "$policy" "$game.html"
           done
           for policy in *.html; do
             game="${policy%.html}"
-            if [[ ! -f "../android-dev/apps/$game/play/privacy-policy.html" ]]; then
+            if [[ ! -v published[$game] ]]; then
               rm -- "$policy"
             fi
           done

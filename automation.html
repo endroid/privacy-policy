@@ -19,12 +19,12 @@
 <body>
 <main>
   <h1>Automation</h1>
-  <p class="meta">Privacy policy · effective <time datetime="2026-11-30">30 November 2026</time><br>
+  <p class="meta">Privacy policy · effective <time datetime="2026-12-24">24 December 2026</time><br>
     Provided by Endroid · <a href="https://endroid.github.io/terms-of-service/automation.html">Terms of service</a></p>
   <h2>Which services receive a request?</h2>
   <p>Automation runs the routines you choose on your phone. For weather, Open-Meteo receives your city search or the coordinates of the city you selected. The app does not ask for your phone’s location. For crypto prices, CoinGecko receives the selected coin IDs. For reset alerts, the app reads the public feed at codex-resets.com without sending a subscription token. Like other web services, each sees the IP address making the request.</p>
   <h2>If you connect a subscription</h2>
-  <p>The usage widget reads subscription limits, percentages and reset times directly from Anthropic or OpenAI. You approve access with the provider; the app keeps that service’s access and refresh tokens in private app storage. It does not send prompts or conversations to fetch usage, and the tokens do not go to Endroid. Signing out of a service removes its saved credentials and usage snapshot from the app.</p>
+  <p>The usage widget reads subscription limits, percentages and reset times directly from Anthropic or OpenAI, for each subscription you connect. You approve access with the provider; the app keeps that subscription’s access and refresh tokens in private app storage, with the account’s email address, if the provider reports it, as a name you can change. It does not send prompts or conversations to fetch usage, and neither the tokens nor the email address go to Endroid. Removing a subscription deletes its name, saved credentials and usage snapshot from the app.</p>
   <h2>If you enable Google Play sales alerts</h2>
   <p>Automation reads the estimated sales reports in the Google Cloud Storage bucket you select. The service-account key you import stays in private app storage. The phone uses it to sign a request to Google and receives a read-only storage token; it does not upload the private key. Reports are processed on the device. The app remembers order numbers from this and the previous month to avoid repeat alerts. A notification can show the app sold, amount, currency and buyer country. Endroid does not receive the report or order numbers.</p>
   <h2>What stays on the phone</h2>
